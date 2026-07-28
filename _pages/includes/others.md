@@ -6,6 +6,8 @@
 - *2013.09 - 2017.07*, B.S., Measurement and Control Technology and Instrumentation, Harbin Institute of Technology, Harbin, China
 
 # 💬 Invited Talks
+- *2026.07* "Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models", School of Management, Harbin Institute of Technology, Harbin, China
+
 - *2026.06* "Contactless Human Falling Detection Systems by WiFi Signal", Shenzhen Research Institute of City University of Hong Kong, Shenzhen, China 
 
 - *2026.01* "Advancement of Nonlinear Neural Networks." Huawei, Dongguan, China 
