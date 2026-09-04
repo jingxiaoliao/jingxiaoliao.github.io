@@ -1,5 +1,7 @@
 # 🔥 News
 
+- *2026.08* I am honored to serve as the Co-Chair of the Neural Network Compression Workshop held by Huawei Hong Kong Research Centre (HKRC).
+  
 - *2026.06* Our paper "Decoupling Representation Learning and Risk Control for Reliable Credit Card Fraud Detection" has been accepted at Decision Support Systems.
 
 - *2026.06* I am honored to serve as the Co-Chair with Prof. Adeel Razi and Prof. Chun-shu Wei of the Special Session in Neuroscience at the 2027 IEEE Symposium for Multidisciplinary Computational Intelligence Incubators (IEEE MCII). 
