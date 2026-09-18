@@ -1,4 +1,5 @@
 # 🎖 Honors and Awards
+- *2026.08* Outstanding PhD Thesis Nomination (Top 1 in the Department of Industrial and Systems Engineering), The Hong Kong Polytechnic University
 - *2025.09* Outstanding PhD Thesis Nomination Award (TOP 10%), Harbin Institute of Technology
 - *2024.11* HIT Merit Student
 - *2023.11* Chen Fang Scholarship, Harbin Institute of Technology
