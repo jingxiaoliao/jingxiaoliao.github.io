@@ -37,4 +37,5 @@
 - Guest Editor in *Signals* SI:[Advanced Signal Processing Techniques for Modern Artificial Intelligence Systems](https://www.mdpi.com/journal/signals/special_issues/24FQK46X46) Submittion Open
 - Co-Chair in Special Session in Neuroscience at [the 2027 IEEE Symposium for Multidisciplinary Computational Intelligence Incubators (IEEE MCII)](https://attend.ieee.org/ssci-2027/symposia/special-session-ci-neuroscience/)
 - Co-Chair in Huawei Workshop: Neural Networks and Model Compression 2026.08.03
-- Review Editor in *Frontiers in Computational Neuroscience* (SCI, IF3.3)
+- Guest Editor in *Frontiers in Computational Neuroscience* (SCI, IF3.3) SI:[Capturing Biological Diversity: Modeling Neuron and Synapse Heterogeneity in Large-Scale Network Simulations
+](https://www.frontiersin.org/research-topics/85997/capturing-biological-diversity-modeling-neuron-and-synapse-heterogeneity-in-large-scale-network-simulations) Submittion Open
