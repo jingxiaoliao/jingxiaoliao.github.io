@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12* Our paper "Compress Any Segment Anything Model (SAM)" has been accepted at IEEE Transactions on Image Processing.
 
 - *2026.08* I am honored to serve as the Co-Chair of the Neural Network Compression Workshop held by Huawei Hong Kong Research Centre (HKRC).
   
