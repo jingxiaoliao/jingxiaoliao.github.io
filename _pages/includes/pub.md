@@ -21,6 +21,8 @@
 
 - ``Micromachines`` Li X, Gao Y, Chen G, Zhang M*, <b>Liao J*</b>, Wang Z, Sun J. [A Wearable Multi-Modal Measurement System with Self-Developed IMUs and Plantar Pressure Sensors for Real-Time Gait Recognition](https://www.mdpi.com/2072-666X/17/3/371).
 
+- ``IEEE TIP`` J Fan, Z Hao, J Shen, SL Jui, Y Zhang, <b>JX Liao</b>, FL Fan*, [Compress Any Segment Anything Model (SAM)](https://ieeexplore.ieee.org/abstract/document/11831069/)[![](https://img.shields.io/github/stars/Juntongkuki/Birkhoff-Model-Compression?style=social&label=Code+Stars)](https://github.com/Juntongkuki/Birkhoff-Model-Compression)
+
 - ``Arxiv`` <b>JX Liao</b>, H Wang, T Li, D Lyu, Y Zhang, C Cai, FL Fan. [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/pdf/2603.29768).
 
 - ``Arxiv`` <b>JX Liao</b>, T Zhang, YH Jiang, F Zhang, HC Dong, FL Fan*, [Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models](https://arxiv.org/pdf/2607.13395).
@@ -35,8 +37,6 @@
 
 - ``Arxiv`` H Pei#, <b>JX Liao</b>#,  Q Zhao, T Gao, S Zhang, X Zhang*, F Fan*, [NeuronSeek: On Stability and Expressivity of Task-Driven Neurons
 ](https://www.preprints.org/manuscript/202506.1586/v1)[![](https://img.shields.io/github/stars/HanyuPei22/NeuronSeek?style=social&label=Code+Stars)]([https://github.com/asdvfghg/ClassBD](https://github.com/HanyuPei22/NeuronSeek))
-
-- ``Arxiv`` J Fan, Z Hao, J Shen, SL Jui, Y Zhang, <b>JX Liao</b>, FL Fan*, [Compress Any Segment Anything Model (SAM)](https://arxiv.org/pdf/2507.08765)[![](https://img.shields.io/github/stars/Juntongkuki/Birkhoff-Model-Compression?style=social&label=Code+Stars)](https://github.com/Juntongkuki/Birkhoff-Model-Compression)
 
 - ``RESS`` C Li, P Dong, Y Jin, <b>JX Liao</b>, SH Chung, C Jiang, X Zhang* [Chaos-inspired active learning for physics-informed neural networks to assess the reliability of multi-state systems](https://www.sciencedirect.com/science/article/pii/S095183202501049X)
 
