@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12* I am honored to organize a special session and serve as a Area Chair at IJCNN 2027.
 
 - *2026.12* I am honored to serve as the Area Chair of ACM MM 2027.
 
